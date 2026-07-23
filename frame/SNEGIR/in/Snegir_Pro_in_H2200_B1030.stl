@@ -1,0 +1,2452 @@
+solid 
+   facet normal 0 1 0
+      outer loop
+         vertex 518.6 11 0
+         vertex 472 11 0
+         vertex 518.6 11 2160
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex 472 11 0
+         vertex 472 11 2158.4
+         vertex 518.6 11 2160
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex 472 11 2158.4
+         vertex -519.6 11 2158.4
+         vertex 518.6 11 2160
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -519.6 11 2158.4
+         vertex -519.6 11 2160
+         vertex 518.6 11 2160
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -520.6 11 2158.4
+         vertex -523 11 2158.4
+         vertex -520.6 11 2160
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -523 11 2158.4
+         vertex -523 11 2205
+         vertex -520.6 11 2160
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -520.6 11 2160
+         vertex -523 11 2205
+         vertex -519.6 11 2160
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -523 11 2205
+         vertex 523 11 2205
+         vertex -519.6 11 2160
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -519.6 11 2160
+         vertex 523 11 2205
+         vertex 518.6 11 2160
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex 523 11 2205
+         vertex 519.6 11 2160
+         vertex 518.6 11 2160
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex 519.6 11 2160
+         vertex 523 11 2205
+         vertex 519.6 11 2158.4
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex 523 11 2205
+         vertex 523 11 2158.4
+         vertex 519.6 11 2158.4
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex 472 -3.5 2160
+         vertex 472 -3.5 2159.4
+         vertex 457.5 -3.5 2159.4
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex 472 -3.5 2160
+         vertex 457.5 -3.5 2159.4
+         vertex 457.5 -3.5 2160
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex 472 -3.5 2158.4
+         vertex 457.5 -3.5 2143.9
+         vertex -473 -3.5 2158.4
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex 457.5 -3.5 2143.9
+         vertex -473 -3.5 2143.9
+         vertex -473 -3.5 2158.4
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex 457.5 -3.5 2143.9
+         vertex 472 -3.5 2158.4
+         vertex 457.5 -3.5 0
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex 472 -3.5 2158.4
+         vertex 472 -3.5 0
+         vertex 457.5 -3.5 0
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -523 -3.5 2158.4
+         vertex -474 -3.5 2158.4
+         vertex -474 -3.5 2143.9
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -523 -3.5 2158.4
+         vertex -474 -3.5 2143.9
+         vertex -523 -3.5 2143.9
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex 523 -3.5 2143.9
+         vertex 473 -3.5 2143.9
+         vertex 473 -3.5 2158.4
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex 523 -3.5 2143.9
+         vertex 473 -3.5 2158.4
+         vertex 523 -3.5 2158.4
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex 473 -4.5 0
+         vertex 473 -4.5 2143.9
+         vertex 458.5 -4.5 2143.9
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex 473 -4.5 0
+         vertex 458.5 -4.5 2143.9
+         vertex 458.5 -4.5 0
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex 523 -4.5 2159.4
+         vertex 473 -4.5 2159.4
+         vertex 523 -4.5 2144.9
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex 473 -4.5 2160
+         vertex 458.5 -4.5 2160
+         vertex 473 -4.5 2159.4
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex 473 -4.5 2159.4
+         vertex 458.5 -4.5 2160
+         vertex 523 -4.5 2144.9
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex 458.5 -4.5 2160
+         vertex 458.5 -4.5 2144.9
+         vertex 523 -4.5 2144.9
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex -523 -4.5 2144.9
+         vertex -474 -4.5 2144.9
+         vertex -474 -4.5 2159.4
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex -523 -4.5 2144.9
+         vertex -474 -4.5 2159.4
+         vertex -523 -4.5 2159.4
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex 457.5 -4.5 2159.4
+         vertex -458.5 -4.5 2159.4
+         vertex -458.5 -4.5 2144.9
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex 457.5 -4.5 2159.4
+         vertex -458.5 -4.5 2144.9
+         vertex 457.5 -4.5 2144.9
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex 519.6 10 0
+         vertex 519.6 10 2158.4
+         vertex 473 10 2158.4
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex 519.6 10 0
+         vertex 473 10 2158.4
+         vertex 473 10 0
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex 473 10 2159.4
+         vertex 523 10 2159.4
+         vertex 473 10 2160
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex 523 10 2159.4
+         vertex 523 10 2206
+         vertex 473 10 2160
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex 473 10 2160
+         vertex 523 10 2206
+         vertex 472 10 2160
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex 523 10 2206
+         vertex -523 10 2206
+         vertex 472 10 2160
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex 472 10 2160
+         vertex -523 10 2206
+         vertex 472 10 2159.4
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex -523 10 2206
+         vertex -473 10 2160
+         vertex 472 10 2159.4
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex 472 10 2159.4
+         vertex -473 10 2160
+         vertex -473 10 2159.4
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex -473 10 2160
+         vertex -523 10 2206
+         vertex -520.6 10 2160
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex -520.6 10 2160
+         vertex -523 10 2206
+         vertex -520.6 10 2159.4
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex -523 10 2206
+         vertex -523 10 2159.4
+         vertex -520.6 10 2159.4
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex 518.6 20 2160
+         vertex 518.6 11 2160
+         vertex 519.6 11 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex 518.6 20 2160
+         vertex 519.6 11 2160
+         vertex 519.6 20 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex 497 -63 2160
+         vertex 495.5858 -63 2160
+         vertex 497.002 -63.00196 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex 495.5858 -63 2160
+         vertex 496.5877 -64.00196 2160
+         vertex 497.002 -63.00196 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex 497.002 -63.00196 2160
+         vertex 496.5877 -64.00196 2160
+         vertex 523.502 -63.00196 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex 496.5877 -64.00196 2160
+         vertex 524.502 -64.00196 2160
+         vertex 523.502 -63.00196 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex 523.502 -63.00196 2160
+         vertex 524.502 -64.00196 2160
+         vertex 523.502 -53.00196 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex 524.502 -64.00196 2160
+         vertex 524.502 -53.00196 2160
+         vertex 523.502 -53.00196 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex 457.5 -24.91421 2160
+         vertex 458.5 -24.5 2160
+         vertex 457.5 -3.5 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex 458.5 -24.5 2160
+         vertex 458.5 -4.5 2160
+         vertex 457.5 -3.5 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex 457.5 -3.5 2160
+         vertex 458.5 -4.5 2160
+         vertex 472 -3.5 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex 458.5 -4.5 2160
+         vertex 473 -4.5 2160
+         vertex 472 -3.5 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex 472 -3.5 2160
+         vertex 473 -4.5 2160
+         vertex 472 10 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex 473 -4.5 2160
+         vertex 473 10 2160
+         vertex 472 10 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex 458.5 -24.5 2160
+         vertex 457.5 -24.91421 2160
+         vertex 496 -62 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex 457.5 -24.91421 2160
+         vertex 494.5858 -62 2160
+         vertex 496 -62 2160
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex 519.6 20 2160
+         vertex 519.6 11 2160
+         vertex 519.6 20 0
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex 519.6 11 2160
+         vertex 519.6 11 2158.4
+         vertex 519.6 20 0
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex 519.6 20 0
+         vertex 519.6 11 2158.4
+         vertex 519.6 10 0
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex 519.6 11 2158.4
+         vertex 519.6 10 2158.4
+         vertex 519.6 10 0
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex 473 10 0
+         vertex 473 10 2158.4
+         vertex 473 -4.5 0
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex 473 10 2158.4
+         vertex 473 -3.5 2143.9
+         vertex 473 -4.5 0
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex 473 -4.5 0
+         vertex 473 -3.5 2143.9
+         vertex 473 -4.5 2143.9
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex 473 -3.5 2143.9
+         vertex 473 10 2158.4
+         vertex 473 -3.5 2158.4
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex 473 -4.5 2160
+         vertex 473 -4.5 2159.4
+         vertex 473 10 2159.4
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex 473 -4.5 2160
+         vertex 473 10 2159.4
+         vertex 473 10 2160
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex 458.5 -4.5 0
+         vertex 458.5 -4.5 2143.9
+         vertex 458.5 -24.5 2143.9
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex 458.5 -4.5 0
+         vertex 458.5 -24.5 2143.9
+         vertex 458.5 -24.5 0
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex 458.5 -24.5 2160
+         vertex 458.5 -24.5 2144.9
+         vertex 458.5 -4.5 2144.9
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex 458.5 -24.5 2160
+         vertex 458.5 -4.5 2144.9
+         vertex 458.5 -4.5 2160
+      endloop
+   endfacet
+   facet normal 0.7071069 0.7071067 0
+      outer loop
+         vertex 458.5 -24.5 0
+         vertex 458.5 -24.5 2143.9
+         vertex 497.002 -63.00196 0
+      endloop
+   endfacet
+   facet normal 0.7071068 0.7071068 -3.774521E-9
+      outer loop
+         vertex 458.5 -24.5 2143.9
+         vertex 497 -63 2143.9
+         vertex 497.002 -63.00196 0
+      endloop
+   endfacet
+   facet normal 0.7091693 0.7050382 0
+      outer loop
+         vertex 497.002 -63.00196 0
+         vertex 497 -63 2143.9
+         vertex 497.002 -63.00196 2160
+      endloop
+   endfacet
+   facet normal 0.7091693 0.7050382 0
+      outer loop
+         vertex 497 -63 2143.9
+         vertex 497 -63 2160
+         vertex 497.002 -63.00196 2160
+      endloop
+   endfacet
+   facet normal 0.7071068 0.7071068 0
+      outer loop
+         vertex 458.5 -24.5 2160
+         vertex 496 -62 2160
+         vertex 496 -62 2144.9
+      endloop
+   endfacet
+   facet normal 0.7071068 0.7071068 0
+      outer loop
+         vertex 458.5 -24.5 2160
+         vertex 496 -62 2144.9
+         vertex 458.5 -24.5 2144.9
+      endloop
+   endfacet
+   facet normal -0.7071095 -0.7071041 0
+      outer loop
+         vertex 495.5858 -63 2160
+         vertex 495.5858 -63 2143.9
+         vertex 496.5877 -64.00196 2160
+      endloop
+   endfacet
+   facet normal -0.7071068 -0.7071068 0
+      outer loop
+         vertex 457.5 -24.91421 2143.9
+         vertex 457.5 -24.91421 0
+         vertex 495.5858 -63 2143.9
+      endloop
+   endfacet
+   facet normal -0.7071105 -0.707103 1.329809E-7
+      outer loop
+         vertex 495.5858 -63 2143.9
+         vertex 457.5 -24.91421 0
+         vertex 496.5877 -64.00196 2160
+      endloop
+   endfacet
+   facet normal -0.7071069 -0.7071067 0
+      outer loop
+         vertex 457.5 -24.91421 0
+         vertex 496.5877 -64.00196 0
+         vertex 496.5877 -64.00196 2160
+      endloop
+   endfacet
+   facet normal -0.7071068 -0.7071068 0
+      outer loop
+         vertex 457.5 -24.91421 2144.9
+         vertex 494.5858 -62 2144.9
+         vertex 494.5858 -62 2160
+      endloop
+   endfacet
+   facet normal -0.7071068 -0.7071068 0
+      outer loop
+         vertex 457.5 -24.91421 2144.9
+         vertex 494.5858 -62 2160
+         vertex 457.5 -24.91421 2160
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex 457.5 -24.91421 0
+         vertex 457.5 -24.91421 2143.9
+         vertex 457.5 -3.5 2143.9
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex 457.5 -24.91421 0
+         vertex 457.5 -3.5 2143.9
+         vertex 457.5 -3.5 0
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex 457.5 -4.5 2144.9
+         vertex 457.5 -24.91421 2144.9
+         vertex 457.5 -4.5 2159.4
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex 457.5 -24.91421 2144.9
+         vertex 457.5 -24.91421 2160
+         vertex 457.5 -4.5 2159.4
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex 457.5 -4.5 2159.4
+         vertex 457.5 -24.91421 2160
+         vertex 457.5 -3.5 2159.4
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex 457.5 -24.91421 2160
+         vertex 457.5 -3.5 2160
+         vertex 457.5 -3.5 2159.4
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex 472 -3.5 0
+         vertex 472 -3.5 2158.4
+         vertex 472 11 2158.4
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex 472 -3.5 0
+         vertex 472 11 2158.4
+         vertex 472 11 0
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex 472 10 2160
+         vertex 472 10 2159.4
+         vertex 472 -3.5 2159.4
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex 472 10 2160
+         vertex 472 -3.5 2159.4
+         vertex 472 -3.5 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -520.6 20 2160
+         vertex -520.6 11 2160
+         vertex -519.6 11 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -520.6 20 2160
+         vertex -519.6 11 2160
+         vertex -519.6 20 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -497.002 -63.00196 2160
+         vertex -497 -63 2160
+         vertex -523.502 -63.00196 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -497 -63 2160
+         vertex -523 -63 2160
+         vertex -523.502 -63.00196 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -523.502 -63.00196 2160
+         vertex -523 -63 2160
+         vertex -523.502 -53.00196 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -523 -63 2160
+         vertex -523 -62 2160
+         vertex -523.502 -53.00196 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -523.502 -53.00196 2160
+         vertex -523 -62 2160
+         vertex -522.502 -53.00196 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -523 -62 2160
+         vertex -522.502 -62 2160
+         vertex -522.502 -53.00196 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -497.4142 -62 2160
+         vertex -496 -62 2160
+         vertex -459.5 -24.08579 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -496 -62 2160
+         vertex -458.5 -24.5 2160
+         vertex -459.5 -24.08579 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -459.5 -24.08579 2160
+         vertex -458.5 -24.5 2160
+         vertex -459.5 -5.5 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -458.5 -24.5 2160
+         vertex -458.5 -4.5 2160
+         vertex -459.5 -5.5 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -459.5 -5.5 2160
+         vertex -458.5 -4.5 2160
+         vertex -474 -5.5 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -458.5 -4.5 2160
+         vertex -473 -4.5 2160
+         vertex -474 -5.5 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -474 -5.5 2160
+         vertex -473 -4.5 2160
+         vertex -474 9 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -473 -4.5 2160
+         vertex -473 10 2160
+         vertex -474 9 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -474 9 2160
+         vertex -473 10 2160
+         vertex -520.6 9 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -473 10 2160
+         vertex -520.6 10 2160
+         vertex -520.6 9 2160
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex -519.6 20 2160
+         vertex -519.6 11 2160
+         vertex -519.6 20 0
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex -519.6 11 2160
+         vertex -519.6 11 2158.4
+         vertex -519.6 20 0
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex -519.6 20 0
+         vertex -519.6 11 2158.4
+         vertex -519.6 10 0
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex -519.6 11 2158.4
+         vertex -519.6 10 2158.4
+         vertex -519.6 10 0
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -519.6 10 0
+         vertex -519.6 10 2158.4
+         vertex -473 10 2158.4
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -519.6 10 0
+         vertex -473 10 2158.4
+         vertex -473 10 0
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex -473 10 0
+         vertex -473 10 2158.4
+         vertex -473 -4.5 0
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex -473 10 2158.4
+         vertex -473 -3.5 2143.9
+         vertex -473 -4.5 0
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex -473 -4.5 0
+         vertex -473 -3.5 2143.9
+         vertex -473 -4.5 2143.9
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex -473 -3.5 2143.9
+         vertex -473 10 2158.4
+         vertex -473 -3.5 2158.4
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex -473 -4.5 2160
+         vertex -473 -4.5 2159.4
+         vertex -473 10 2159.4
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex -473 -4.5 2160
+         vertex -473 10 2159.4
+         vertex -473 10 2160
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -473 -4.5 0
+         vertex -473 -4.5 2143.9
+         vertex -458.5 -4.5 2143.9
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -473 -4.5 0
+         vertex -458.5 -4.5 2143.9
+         vertex -458.5 -4.5 0
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -458.5 -4.5 2160
+         vertex -458.5 -4.5 2159.4
+         vertex -473 -4.5 2159.4
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -458.5 -4.5 2160
+         vertex -473 -4.5 2159.4
+         vertex -473 -4.5 2160
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex -458.5 -4.5 0
+         vertex -458.5 -4.5 2143.9
+         vertex -458.5 -24.5 2143.9
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex -458.5 -4.5 0
+         vertex -458.5 -24.5 2143.9
+         vertex -458.5 -24.5 0
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex -458.5 -24.5 2160
+         vertex -458.5 -24.5 2144.9
+         vertex -458.5 -4.5 2160
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex -458.5 -24.5 2144.9
+         vertex -458.5 -4.5 2159.4
+         vertex -458.5 -4.5 2160
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex -458.5 -4.5 2159.4
+         vertex -458.5 -24.5 2144.9
+         vertex -458.5 -4.5 2144.9
+      endloop
+   endfacet
+   facet normal 0.7071069 -0.7071067 0
+      outer loop
+         vertex -458.5 -24.5 0
+         vertex -458.5 -24.5 2143.9
+         vertex -497.002 -63.00196 0
+      endloop
+   endfacet
+   facet normal 0.7071068 -0.7071068 3.774521E-9
+      outer loop
+         vertex -458.5 -24.5 2143.9
+         vertex -497 -63 2143.9
+         vertex -497.002 -63.00196 0
+      endloop
+   endfacet
+   facet normal 0.7091693 -0.7050382 0
+      outer loop
+         vertex -497.002 -63.00196 0
+         vertex -497 -63 2143.9
+         vertex -497.002 -63.00196 2160
+      endloop
+   endfacet
+   facet normal 0.7091693 -0.7050382 0
+      outer loop
+         vertex -497 -63 2143.9
+         vertex -497 -63 2160
+         vertex -497.002 -63.00196 2160
+      endloop
+   endfacet
+   facet normal 0.7071068 -0.7071068 0
+      outer loop
+         vertex -458.5 -24.5 2160
+         vertex -496 -62 2160
+         vertex -496 -62 2144.9
+      endloop
+   endfacet
+   facet normal 0.7071068 -0.7071068 0
+      outer loop
+         vertex -458.5 -24.5 2160
+         vertex -496 -62 2144.9
+         vertex -458.5 -24.5 2144.9
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -522.502 -53.00196 2143.9
+         vertex -522.502 -53.00196 0
+         vertex -523 -53.00196 2143.9
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -522.502 -53.00196 0
+         vertex -523.502 -53.00196 0
+         vertex -523 -53.00196 2143.9
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -523 -53.00196 2143.9
+         vertex -523.502 -53.00196 0
+         vertex -523 -53.00196 2144.9
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -523.502 -53.00196 0
+         vertex -523.502 -53.00196 2160
+         vertex -523 -53.00196 2144.9
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -523 -53.00196 2144.9
+         vertex -523.502 -53.00196 2160
+         vertex -522.502 -53.00196 2144.9
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -523.502 -53.00196 2160
+         vertex -522.502 -53.00196 2160
+         vertex -522.502 -53.00196 2144.9
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex -522.502 -53.00196 0
+         vertex -522.502 -53.00196 2143.9
+         vertex -522.502 -62.00196 2143.9
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex -522.502 -53.00196 0
+         vertex -522.502 -62.00196 2143.9
+         vertex -522.502 -62.00196 0
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex -522.502 -53.00196 2160
+         vertex -522.502 -62 2160
+         vertex -522.502 -62 2144.9
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex -522.502 -53.00196 2160
+         vertex -522.502 -62 2144.9
+         vertex -522.502 -53.00196 2144.9
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -522.502 -62.00196 0
+         vertex -522.502 -62.00196 2143.9
+         vertex -497.4162 -62.00196 2143.9
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -522.502 -62.00196 0
+         vertex -497.4162 -62.00196 2143.9
+         vertex -497.4162 -62.00196 0
+      endloop
+   endfacet
+   facet normal -0.7071069 0.7071067 0
+      outer loop
+         vertex -497.4162 -62.00196 0
+         vertex -497.4162 -62.00196 2143.9
+         vertex -459.5 -24.08579 2143.9
+      endloop
+   endfacet
+   facet normal -0.7071069 0.7071067 0
+      outer loop
+         vertex -497.4162 -62.00196 0
+         vertex -459.5 -24.08579 2143.9
+         vertex -459.5 -24.08579 0
+      endloop
+   endfacet
+   facet normal -0.7071068 0.7071068 0
+      outer loop
+         vertex -459.5 -24.08579 2144.9
+         vertex -497.4142 -62 2144.9
+         vertex -497.4142 -62 2160
+      endloop
+   endfacet
+   facet normal -0.7071068 0.7071068 0
+      outer loop
+         vertex -459.5 -24.08579 2144.9
+         vertex -497.4142 -62 2160
+         vertex -459.5 -24.08579 2160
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -459.5 -24.08579 0
+         vertex -459.5 -24.08579 2143.9
+         vertex -459.5 -5.5 2143.9
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -459.5 -24.08579 0
+         vertex -459.5 -5.5 2143.9
+         vertex -459.5 -5.5 0
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -459.5 -5.5 2160
+         vertex -459.5 -5.5 2144.9
+         vertex -459.5 -24.08579 2144.9
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -459.5 -5.5 2160
+         vertex -459.5 -24.08579 2144.9
+         vertex -459.5 -24.08579 2160
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex -459.5 -5.5 0
+         vertex -459.5 -5.5 2143.9
+         vertex -474 -5.5 2143.9
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex -459.5 -5.5 0
+         vertex -474 -5.5 2143.9
+         vertex -474 -5.5 0
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex -474 -5.5 2160
+         vertex -474 -5.5 2144.9
+         vertex -459.5 -5.5 2144.9
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex -474 -5.5 2160
+         vertex -459.5 -5.5 2144.9
+         vertex -459.5 -5.5 2160
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -474 -3.5 2158.4
+         vertex -474 9 2158.4
+         vertex -474 -3.5 2143.9
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -474 9 2158.4
+         vertex -474 9 0
+         vertex -474 -3.5 2143.9
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -474 -3.5 2143.9
+         vertex -474 9 0
+         vertex -474 -5.5 2143.9
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -474 9 0
+         vertex -474 -5.5 0
+         vertex -474 -5.5 2143.9
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -474 -4.5 2144.9
+         vertex -474 -5.5 2144.9
+         vertex -474 -4.5 2159.4
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -474 -5.5 2144.9
+         vertex -474 -5.5 2160
+         vertex -474 -4.5 2159.4
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -474 -4.5 2159.4
+         vertex -474 -5.5 2160
+         vertex -474 9 2159.4
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -474 -5.5 2160
+         vertex -474 9 2160
+         vertex -474 9 2159.4
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex -474 9 0
+         vertex -474 9 2158.4
+         vertex -520.6 9 2158.4
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex -474 9 0
+         vertex -520.6 9 2158.4
+         vertex -520.6 9 0
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex -520.6 9 2160
+         vertex -520.6 9 2159.4
+         vertex -474 9 2159.4
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex -520.6 9 2160
+         vertex -474 9 2159.4
+         vertex -474 9 2160
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -520.6 9 2158.4
+         vertex -520.6 11 2158.4
+         vertex -520.6 9 0
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -520.6 11 2160
+         vertex -520.6 20 2160
+         vertex -520.6 11 2158.4
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -520.6 11 2158.4
+         vertex -520.6 20 2160
+         vertex -520.6 9 0
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -520.6 20 2160
+         vertex -520.6 20 0
+         vertex -520.6 9 0
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -520.6 10 2160
+         vertex -520.6 10 2159.4
+         vertex -520.6 9 2159.4
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -520.6 10 2160
+         vertex -520.6 9 2159.4
+         vertex -520.6 9 2160
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -523 -3.5 2143.9
+         vertex -523 -4.5 2144.9
+         vertex -523 -3.5 2158.4
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -523 -4.5 2144.9
+         vertex -523 -4.5 2159.4
+         vertex -523 -3.5 2158.4
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -523 -3.5 2158.4
+         vertex -523 -4.5 2159.4
+         vertex -523 11 2158.4
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -523 -4.5 2159.4
+         vertex -523 10 2159.4
+         vertex -523 11 2158.4
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -523 11 2158.4
+         vertex -523 10 2159.4
+         vertex -523 11 2205
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -523 10 2159.4
+         vertex -523 10 2206
+         vertex -523 11 2205
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -523 11 2205
+         vertex -523 10 2206
+         vertex -523 20 2205
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -523 10 2206
+         vertex -523 20 2206
+         vertex -523 20 2205
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -523 -4.5 2144.9
+         vertex -523 -3.5 2143.9
+         vertex -523 -53.00196 2144.9
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -523 -3.5 2143.9
+         vertex -523 -53.00196 2143.9
+         vertex -523 -53.00196 2144.9
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -523 -62 2160
+         vertex -523 -63 2160
+         vertex -523 -62 2209.9
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -523 -63 2160
+         vertex -523 -63 2210.9
+         vertex -523 -62 2209.9
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -523 -62 2209.9
+         vertex -523 -63 2210.9
+         vertex -523 -52 2209.9
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -523 -63 2210.9
+         vertex -523 -52 2210.9
+         vertex -523 -52 2209.9
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -474 9 2159.4
+         vertex -520.6 9 2159.4
+         vertex -474 -4.5 2159.4
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -520.6 10 2159.4
+         vertex -523 10 2159.4
+         vertex -520.6 9 2159.4
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -523 10 2159.4
+         vertex -523 -4.5 2159.4
+         vertex -520.6 9 2159.4
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -523 -4.5 2159.4
+         vertex -474 -4.5 2159.4
+         vertex -520.6 9 2159.4
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -473 10 2159.4
+         vertex -473 -4.5 2159.4
+         vertex 472 10 2159.4
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -473 -4.5 2159.4
+         vertex -458.5 -4.5 2159.4
+         vertex 472 10 2159.4
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex 472 10 2159.4
+         vertex 457.5 -3.5 2159.4
+         vertex 472 -3.5 2159.4
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex 472 10 2159.4
+         vertex -458.5 -4.5 2159.4
+         vertex 457.5 -3.5 2159.4
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -458.5 -4.5 2159.4
+         vertex 457.5 -4.5 2159.4
+         vertex 457.5 -3.5 2159.4
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex 523 10 2159.4
+         vertex 473 10 2159.4
+         vertex 473 -4.5 2159.4
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex 523 10 2159.4
+         vertex 473 -4.5 2159.4
+         vertex 523 -4.5 2159.4
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -459.5 -5.5 2144.9
+         vertex -474 -5.5 2144.9
+         vertex -459.5 -24.08579 2144.9
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -474 -4.5 2144.9
+         vertex -523 -4.5 2144.9
+         vertex -474 -5.5 2144.9
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -474 -5.5 2144.9
+         vertex -523 -4.5 2144.9
+         vertex -459.5 -24.08579 2144.9
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -523 -4.5 2144.9
+         vertex -523 -53.00196 2144.9
+         vertex -459.5 -24.08579 2144.9
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -459.5 -24.08579 2144.9
+         vertex -522.502 -53.00196 2144.9
+         vertex -497.4142 -62 2144.9
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -522.502 -53.00196 2144.9
+         vertex -522.502 -62 2144.9
+         vertex -497.4142 -62 2144.9
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -522.502 -53.00196 2144.9
+         vertex -459.5 -24.08579 2144.9
+         vertex -523 -53.00196 2144.9
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -458.5 -4.5 2144.9
+         vertex -458.5 -24.5 2144.9
+         vertex 457.5 -4.5 2144.9
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -458.5 -24.5 2144.9
+         vertex -496 -62 2144.9
+         vertex 457.5 -4.5 2144.9
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex 457.5 -4.5 2144.9
+         vertex -496 -62 2144.9
+         vertex 457.5 -24.91421 2144.9
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -496 -62 2144.9
+         vertex 494.5858 -62 2144.9
+         vertex 457.5 -24.91421 2144.9
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex 458.5 -4.5 2144.9
+         vertex 458.5 -24.5 2144.9
+         vertex 523 -4.5 2144.9
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex 458.5 -24.5 2144.9
+         vertex 496 -62 2144.9
+         vertex 523 -4.5 2144.9
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex 523 -4.5 2144.9
+         vertex 496 -62 2144.9
+         vertex 523 -62 2144.9
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -497.4142 -62 2144.9
+         vertex -522.502 -62 2144.9
+         vertex -497.4142 -62 2160
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -522.502 -62 2144.9
+         vertex -522.502 -62 2160
+         vertex -497.4142 -62 2160
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -523 -62 2160
+         vertex -523 -62 2209.9
+         vertex -522.502 -62 2160
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -523 -62 2209.9
+         vertex 523 -62 2209.9
+         vertex -522.502 -62 2160
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -522.502 -62 2160
+         vertex 523 -62 2209.9
+         vertex -497.4142 -62 2160
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex 523 -62 2209.9
+         vertex -496 -62 2160
+         vertex -497.4142 -62 2160
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -496 -62 2160
+         vertex 523 -62 2209.9
+         vertex -496 -62 2144.9
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex 523 -62 2209.9
+         vertex 494.5858 -62 2160
+         vertex -496 -62 2144.9
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -496 -62 2144.9
+         vertex 494.5858 -62 2160
+         vertex 494.5858 -62 2144.9
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex 494.5858 -62 2160
+         vertex 523 -62 2209.9
+         vertex 496 -62 2160
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex 496 -62 2160
+         vertex 523 -62 2209.9
+         vertex 496 -62 2144.9
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex 523 -62 2209.9
+         vertex 523 -62 2144.9
+         vertex 496 -62 2144.9
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex -523 -63 2160
+         vertex -497 -63 2160
+         vertex -523 -63 2210.9
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex -497 -63 2143.9
+         vertex 495.5858 -63 2143.9
+         vertex -497 -63 2160
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex -497 -63 2160
+         vertex 495.5858 -63 2143.9
+         vertex -523 -63 2210.9
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex 495.5858 -63 2143.9
+         vertex 495.5858 -63 2160
+         vertex -523 -63 2210.9
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex -523 -63 2210.9
+         vertex 495.5858 -63 2160
+         vertex 523 -63 2210.9
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex 495.5858 -63 2160
+         vertex 497 -63 2160
+         vertex 523 -63 2210.9
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex 523 -63 2210.9
+         vertex 497 -63 2160
+         vertex 523 -63 2143.9
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex 497 -63 2160
+         vertex 497 -63 2143.9
+         vertex 523 -63 2143.9
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -523 -3.5 2143.9
+         vertex -474 -3.5 2143.9
+         vertex -523 -53.00196 2143.9
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -474 -3.5 2143.9
+         vertex -474 -5.5 2143.9
+         vertex -523 -53.00196 2143.9
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -523 -53.00196 2143.9
+         vertex -474 -5.5 2143.9
+         vertex -522.502 -53.00196 2143.9
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -474 -5.5 2143.9
+         vertex -459.5 -5.5 2143.9
+         vertex -522.502 -53.00196 2143.9
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -522.502 -53.00196 2143.9
+         vertex -459.5 -5.5 2143.9
+         vertex -522.502 -62.00196 2143.9
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -459.5 -5.5 2143.9
+         vertex -459.5 -24.08579 2143.9
+         vertex -522.502 -62.00196 2143.9
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -522.502 -62.00196 2143.9
+         vertex -459.5 -24.08579 2143.9
+         vertex -497.4162 -62.00196 2143.9
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex 495.5858 -63 2143.9
+         vertex -497 -63 2143.9
+         vertex 457.5 -24.91421 2143.9
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -497 -63 2143.9
+         vertex -458.5 -24.5 2143.9
+         vertex 457.5 -24.91421 2143.9
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex 457.5 -24.91421 2143.9
+         vertex -458.5 -24.5 2143.9
+         vertex 457.5 -3.5 2143.9
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -458.5 -24.5 2143.9
+         vertex -458.5 -4.5 2143.9
+         vertex 457.5 -3.5 2143.9
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex 457.5 -3.5 2143.9
+         vertex -458.5 -4.5 2143.9
+         vertex -473 -3.5 2143.9
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -458.5 -4.5 2143.9
+         vertex -473 -4.5 2143.9
+         vertex -473 -3.5 2143.9
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex 523 -63 2143.9
+         vertex 497 -63 2143.9
+         vertex 523 -3.5 2143.9
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex 497 -63 2143.9
+         vertex 458.5 -24.5 2143.9
+         vertex 523 -3.5 2143.9
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex 523 -3.5 2143.9
+         vertex 473 -4.5 2143.9
+         vertex 473 -3.5 2143.9
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex 523 -3.5 2143.9
+         vertex 458.5 -24.5 2143.9
+         vertex 473 -4.5 2143.9
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex 458.5 -24.5 2143.9
+         vertex 458.5 -4.5 2143.9
+         vertex 473 -4.5 2143.9
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -523 11 2158.4
+         vertex -520.6 11 2158.4
+         vertex -523 -3.5 2158.4
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -520.6 11 2158.4
+         vertex -520.6 9 2158.4
+         vertex -523 -3.5 2158.4
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -523 -3.5 2158.4
+         vertex -520.6 9 2158.4
+         vertex -474 -3.5 2158.4
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -520.6 9 2158.4
+         vertex -474 9 2158.4
+         vertex -474 -3.5 2158.4
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex 472 -3.5 2158.4
+         vertex -473 -3.5 2158.4
+         vertex 472 11 2158.4
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -473 -3.5 2158.4
+         vertex -473 10 2158.4
+         vertex 472 11 2158.4
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex 472 11 2158.4
+         vertex -473 10 2158.4
+         vertex -519.6 11 2158.4
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -473 10 2158.4
+         vertex -519.6 10 2158.4
+         vertex -519.6 11 2158.4
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex 523 -3.5 2158.4
+         vertex 519.6 10 2158.4
+         vertex 523 11 2158.4
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex 519.6 10 2158.4
+         vertex 519.6 11 2158.4
+         vertex 523 11 2158.4
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex 519.6 10 2158.4
+         vertex 523 -3.5 2158.4
+         vertex 473 10 2158.4
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex 523 -3.5 2158.4
+         vertex 473 -3.5 2158.4
+         vertex 473 10 2158.4
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex 518.6 20 0
+         vertex 519.6 20 0
+         vertex 518.6 11 0
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex 519.6 20 0
+         vertex 519.6 10 0
+         vertex 518.6 11 0
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex 518.6 11 0
+         vertex 519.6 10 0
+         vertex 472 11 0
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex 519.6 10 0
+         vertex 473 10 0
+         vertex 472 11 0
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex 472 11 0
+         vertex 473 10 0
+         vertex 472 -3.5 0
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex 473 10 0
+         vertex 473 -4.5 0
+         vertex 472 -3.5 0
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex 472 -3.5 0
+         vertex 473 -4.5 0
+         vertex 457.5 -3.5 0
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex 473 -4.5 0
+         vertex 458.5 -4.5 0
+         vertex 457.5 -3.5 0
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex 457.5 -3.5 0
+         vertex 458.5 -4.5 0
+         vertex 457.5 -24.91421 0
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex 458.5 -4.5 0
+         vertex 458.5 -24.5 0
+         vertex 457.5 -24.91421 0
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex 457.5 -24.91421 0
+         vertex 458.5 -24.5 0
+         vertex 496.5877 -64.00196 0
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex 458.5 -24.5 0
+         vertex 497.002 -63.00196 0
+         vertex 496.5877 -64.00196 0
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex 496.5877 -64.00196 0
+         vertex 497.002 -63.00196 0
+         vertex 524.502 -64.00196 0
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex 497.002 -63.00196 0
+         vertex 523.502 -63.00196 0
+         vertex 524.502 -64.00196 0
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex 524.502 -64.00196 0
+         vertex 523.502 -63.00196 0
+         vertex 524.502 -53.00196 0
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex 523.502 -63.00196 0
+         vertex 523.502 -53.00196 0
+         vertex 524.502 -53.00196 0
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -523 20 2205
+         vertex 523 20 2205
+         vertex 523 11 2205
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -523 20 2205
+         vertex 523 11 2205
+         vertex -523 11 2205
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex 523 20 2205
+         vertex 523 20 2206
+         vertex 523 11 2205
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex 523 20 2206
+         vertex 523 10 2206
+         vertex 523 11 2205
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex 523 11 2205
+         vertex 523 10 2206
+         vertex 523 11 2158.4
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex 523 10 2206
+         vertex 523 10 2159.4
+         vertex 523 11 2158.4
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex 523 11 2158.4
+         vertex 523 10 2159.4
+         vertex 523 -3.5 2158.4
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex 523 10 2159.4
+         vertex 523 -4.5 2159.4
+         vertex 523 -3.5 2158.4
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex 523 -3.5 2158.4
+         vertex 523 -4.5 2159.4
+         vertex 523 -3.5 2143.9
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex 523 -4.5 2159.4
+         vertex 523 -4.5 2144.9
+         vertex 523 -3.5 2143.9
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex 523 -3.5 2143.9
+         vertex 523 -4.5 2144.9
+         vertex 523 -63 2143.9
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex 523 -4.5 2144.9
+         vertex 523 -62 2144.9
+         vertex 523 -63 2143.9
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex 523 -63 2143.9
+         vertex 523 -62 2144.9
+         vertex 523 -63 2210.9
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex 523 -62 2144.9
+         vertex 523 -62 2209.9
+         vertex 523 -63 2210.9
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex 523 -63 2210.9
+         vertex 523 -62 2209.9
+         vertex 523 -52 2210.9
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex 523 -62 2209.9
+         vertex 523 -52 2209.9
+         vertex 523 -52 2210.9
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex 518.6 20 2160
+         vertex 518.6 20 0
+         vertex 518.6 11 0
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex 518.6 20 2160
+         vertex 518.6 11 0
+         vertex 518.6 11 2160
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -523 10 2206
+         vertex 523 10 2206
+         vertex 523 20 2206
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -523 10 2206
+         vertex 523 20 2206
+         vertex -523 20 2206
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex 519.6 20 2160
+         vertex 519.6 20 0
+         vertex 518.6 20 0
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex 519.6 20 2160
+         vertex 518.6 20 0
+         vertex 518.6 20 2160
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex 496.5877 -64.00196 2160
+         vertex 496.5877 -64.00196 0
+         vertex 524.502 -64.00196 0
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex 496.5877 -64.00196 2160
+         vertex 524.502 -64.00196 0
+         vertex 524.502 -64.00196 2160
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex 524.502 -64.00196 2160
+         vertex 524.502 -64.00196 0
+         vertex 524.502 -53.00196 0
+      endloop
+   endfacet
+   facet normal 1 0 0
+      outer loop
+         vertex 524.502 -64.00196 2160
+         vertex 524.502 -53.00196 0
+         vertex 524.502 -53.00196 2160
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex 524.502 -53.00196 2160
+         vertex 524.502 -53.00196 0
+         vertex 523.502 -53.00196 0
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex 524.502 -53.00196 2160
+         vertex 523.502 -53.00196 0
+         vertex 523.502 -53.00196 2160
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex 523.502 -53.00196 2160
+         vertex 523.502 -53.00196 0
+         vertex 523.502 -63.00196 0
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex 523.502 -53.00196 2160
+         vertex 523.502 -63.00196 0
+         vertex 523.502 -63.00196 2160
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex 523.502 -63.00196 2160
+         vertex 523.502 -63.00196 0
+         vertex 497.002 -63.00196 0
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex 523.502 -63.00196 2160
+         vertex 497.002 -63.00196 0
+         vertex 497.002 -63.00196 2160
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -519.6 20 2160
+         vertex -519.6 20 0
+         vertex -520.6 20 0
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -519.6 20 2160
+         vertex -520.6 20 0
+         vertex -520.6 20 2160
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -523.502 -53.00196 2160
+         vertex -523.502 -53.00196 0
+         vertex -523.502 -63.00196 0
+      endloop
+   endfacet
+   facet normal -1 0 0
+      outer loop
+         vertex -523.502 -53.00196 2160
+         vertex -523.502 -63.00196 0
+         vertex -523.502 -63.00196 2160
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex -523.502 -63.00196 2160
+         vertex -523.502 -63.00196 0
+         vertex -497.002 -63.00196 0
+      endloop
+   endfacet
+   facet normal 0 -1 0
+      outer loop
+         vertex -523.502 -63.00196 2160
+         vertex -497.002 -63.00196 0
+         vertex -497.002 -63.00196 2160
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -520.6 9 0
+         vertex -519.6 10 0
+         vertex -474 9 0
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -519.6 10 0
+         vertex -473 10 0
+         vertex -474 9 0
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -474 9 0
+         vertex -473 10 0
+         vertex -474 -5.5 0
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -473 10 0
+         vertex -473 -4.5 0
+         vertex -474 -5.5 0
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -474 -5.5 0
+         vertex -473 -4.5 0
+         vertex -459.5 -5.5 0
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -473 -4.5 0
+         vertex -458.5 -4.5 0
+         vertex -459.5 -5.5 0
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -459.5 -5.5 0
+         vertex -458.5 -4.5 0
+         vertex -459.5 -24.08579 0
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -458.5 -4.5 0
+         vertex -458.5 -24.5 0
+         vertex -459.5 -24.08579 0
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -459.5 -24.08579 0
+         vertex -458.5 -24.5 0
+         vertex -497.4162 -62.00196 0
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -458.5 -24.5 0
+         vertex -497.002 -63.00196 0
+         vertex -497.4162 -62.00196 0
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -497.4162 -62.00196 0
+         vertex -497.002 -63.00196 0
+         vertex -522.502 -62.00196 0
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -497.002 -63.00196 0
+         vertex -523.502 -63.00196 0
+         vertex -522.502 -62.00196 0
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -522.502 -62.00196 0
+         vertex -523.502 -63.00196 0
+         vertex -522.502 -53.00196 0
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -523.502 -63.00196 0
+         vertex -523.502 -53.00196 0
+         vertex -522.502 -53.00196 0
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -519.6 10 0
+         vertex -520.6 9 0
+         vertex -519.6 20 0
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -520.6 9 0
+         vertex -520.6 20 0
+         vertex -519.6 20 0
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -523 20 2206
+         vertex 523 20 2206
+         vertex 523 20 2205
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -523 20 2206
+         vertex 523 20 2205
+         vertex -523 20 2205
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -523 -63 2210.9
+         vertex 523 -63 2210.9
+         vertex 523 -52 2210.9
+      endloop
+   endfacet
+   facet normal 0 0 1
+      outer loop
+         vertex -523 -63 2210.9
+         vertex 523 -52 2210.9
+         vertex -523 -52 2210.9
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -523 -52 2210.9
+         vertex 523 -52 2210.9
+         vertex 523 -52 2209.9
+      endloop
+   endfacet
+   facet normal 0 1 0
+      outer loop
+         vertex -523 -52 2210.9
+         vertex 523 -52 2209.9
+         vertex -523 -52 2209.9
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -523 -52 2209.9
+         vertex 523 -52 2209.9
+         vertex 523 -62 2209.9
+      endloop
+   endfacet
+   facet normal 0 0 -1
+      outer loop
+         vertex -523 -52 2209.9
+         vertex 523 -62 2209.9
+         vertex -523 -62 2209.9
+      endloop
+   endfacet
+endsolid

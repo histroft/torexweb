@@ -1,0 +1,35 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+**/.venv/
+**/venv/
+**/env/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Local configuration and IDE files
+.env
+.vscode/
+.idea/
+.agents/
+*.log
+
+# Render output, uploads, orders and temporary work
+temp/
+result/
+**/temp/
+**/result/
+**/orders/
+**/uploads/
+**/logs/
+**/backup/
+
+# Embedded repository metadata
+**/.git/
+
+# SQLite runtime files
+*.db-shm
+*.db-wal
+*.db-journal
